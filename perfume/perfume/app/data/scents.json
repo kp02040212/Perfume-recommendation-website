@@ -1,0 +1,68 @@
+[
+  {"group": "자연과 공기", "color": "#1f7f9c", "scents": [
+    {"key": "rain", "name": "비 냄새", "hint": "비 온 뒤의 거리", "search": "비냄새", "family": "aqua", "words": ["비", "비온", "빗물", "소나기", "장마"]},
+    {"key": "dawn", "name": "새벽 공기", "hint": "차갑고 맑은 공기", "search": "새벽공기", "family": "aqua", "words": ["새벽", "아침공기", "맑은공기"]},
+    {"key": "sea", "name": "바닷바람", "hint": "짭짤하고 시원한 바다", "search": "바다향 아쿠아", "family": "aqua", "words": ["바다", "해변", "파도", "바닷", "아쿠아", "시원", "여름"]},
+    {"key": "snow", "name": "눈 내린 날", "hint": "서늘하고 깨끗한 겨울", "search": "겨울 눈 향", "family": "aqua", "words": ["눈내", "눈오", "첫눈", "함박눈", "겨울"]},
+    {"key": "earth", "name": "젖은 흙", "hint": "비에 젖은 땅", "search": "흙냄새", "family": "wood", "words": ["흙", "땅냄새"]},
+    {"key": "forest", "name": "숲속", "hint": "나무와 풀이 섞인 공기", "search": "숲향", "family": "wood", "words": ["숲", "산림", "피톤치드"]},
+    {"key": "grass", "name": "갓 깎은 잔디", "hint": "풋풋한 풀 냄새", "search": "풀향 그린", "family": "wood", "words": ["잔디", "풀냄새", "풀향", "풋풋"]}
+  ]},
+  {"group": "꽃", "color": "#cf3f75", "scents": [
+    {"key": "rose", "name": "장미", "hint": "화사한 꽃다발", "search": "장미 로즈", "family": "floral", "words": ["장미", "로즈", "꽃", "플라워"]},
+    {"key": "jasmine", "name": "재스민", "hint": "진하고 우아한 흰 꽃", "search": "자스민", "family": "floral", "words": ["재스민", "자스민"]},
+    {"key": "lavender", "name": "라벤더", "hint": "차분해지는 보라색 꽃", "search": "라벤더", "family": "floral", "words": ["라벤더"]},
+    {"key": "cherryblossom", "name": "벚꽃", "hint": "여리고 은은한 봄", "search": "벚꽃 체리블라썸", "family": "floral", "words": ["벚꽃", "봄"]},
+    {"key": "freesia", "name": "프리지아", "hint": "맑고 산뜻한 꽃", "search": "프리지아", "family": "floral", "words": ["프리지아"]},
+    {"key": "peony", "name": "작약", "hint": "물기 많은 분홍 꽃", "search": "피오니 작약", "family": "floral", "words": ["작약", "피오니"]},
+    {"key": "muguet", "name": "은방울꽃", "hint": "깨끗한 비누를 닮은 꽃", "search": "은방울꽃", "family": "floral", "words": ["은방울"]},
+    {"key": "magnolia", "name": "목련", "hint": "크림처럼 부드러운 꽃", "search": "목련 매그놀리아", "family": "floral", "words": ["목련", "매그놀리아"]}
+  ]},
+  {"group": "상큼한 귤류", "color": "#d18a00", "scents": [
+    {"key": "lemon", "name": "레몬", "hint": "톡 쏘는 새콤함", "search": "레몬", "family": "citrus", "words": ["레몬", "상큼", "시트러스"]},
+    {"key": "orange", "name": "오렌지", "hint": "달콤하고 밝은 귤 향", "search": "오렌지 만다린", "family": "citrus", "words": ["오렌지", "귤", "만다린"]},
+    {"key": "grapefruit", "name": "자몽", "hint": "쌉싸름한 상큼함", "search": "자몽", "family": "citrus", "words": ["자몽"]},
+    {"key": "lime", "name": "라임", "hint": "모히토 같은 청량함", "search": "라임", "family": "citrus", "words": ["라임", "모히토", "청량"]},
+    {"key": "bergamot", "name": "베르가못", "hint": "얼그레이 홍차의 상큼함", "search": "베르가못", "family": "citrus", "words": ["베르가못", "얼그레이"]},
+    {"key": "yuzu", "name": "유자", "hint": "따뜻한 유자차", "search": "유자", "family": "citrus", "words": ["유자"]}
+  ]},
+  {"group": "과일", "color": "#d4502d", "scents": [
+    {"key": "peach", "name": "복숭아", "hint": "말랑하고 달콤한 과즙", "search": "복숭아", "family": "fruity", "words": ["복숭아", "피치", "과일"]},
+    {"key": "apple", "name": "사과", "hint": "아삭하고 싱그러운 향", "search": "사과 애플", "family": "fruity", "words": ["사과", "애플"]},
+    {"key": "pear", "name": "배", "hint": "물 많고 은은한 단맛", "search": "배 페어", "family": "fruity", "words": ["달콤한배", "과일배", "서양배", "페어"]},
+    {"key": "strawberry", "name": "딸기", "hint": "새콤달콤한 딸기", "search": "딸기", "family": "fruity", "words": ["딸기"]},
+    {"key": "cherry", "name": "체리", "hint": "진하고 새빨간 단맛", "search": "체리", "family": "fruity", "words": ["체리향", "블랙체리"]},
+    {"key": "fig", "name": "무화과", "hint": "풋풋하고 크리미한 과일", "search": "무화과", "family": "fruity", "words": ["무화과", "피그"]},
+    {"key": "coconut", "name": "코코넛", "hint": "휴양지의 선크림", "search": "코코넛", "family": "fruity", "words": ["코코넛", "휴양지"]}
+  ]},
+  {"group": "나무와 연기", "color": "#84532c", "scents": [
+    {"key": "sandalwood", "name": "샌달우드", "hint": "크림처럼 부드러운 나무", "search": "샌달우드", "family": "wood", "words": ["샌달우드", "백단", "나무", "우드"]},
+    {"key": "cedar", "name": "연필 나무", "hint": "막 깎은 연필, 시더우드", "search": "시더우드", "family": "wood", "words": ["연필", "시더우드"]},
+    {"key": "hinoki", "name": "편백나무", "hint": "일본 온천의 욕조", "search": "히노키 편백", "family": "wood", "words": ["편백", "히노키", "온천"]},
+    {"key": "pine", "name": "소나무", "hint": "솔잎을 비빈 향", "search": "소나무 솔향", "family": "wood", "words": ["소나무", "솔잎"]},
+    {"key": "vetiver", "name": "베티버", "hint": "건조한 풀뿌리와 흙", "search": "베티버", "family": "wood", "words": ["베티버"]},
+    {"key": "incense", "name": "절 향", "hint": "은은하게 타는 향 연기", "search": "인센스", "family": "wood", "words": ["인센스", "사찰", "절냄새", "절향", "향연기"]},
+    {"key": "leather", "name": "가죽", "hint": "새 가죽 재킷", "search": "가죽 레더", "family": "wood", "words": ["가죽", "레더"]}
+  ]},
+  {"group": "포근하고 깨끗한", "color": "#7b70ad", "scents": [
+    {"key": "babypowder", "name": "베이비 파우더", "hint": "보송한 아기 냄새", "search": "베이비파우더", "family": "musk", "words": ["베이비", "파우더", "아기", "보송"]},
+    {"key": "soap", "name": "비누", "hint": "막 씻고 나온 느낌", "search": "비누향", "family": "musk", "words": ["비누", "씻고", "깨끗"]},
+    {"key": "cotton", "name": "갓 마른 빨래", "hint": "햇볕에 말린 이불", "search": "코튼", "family": "musk", "words": ["빨래", "코튼", "이불", "세탁", "섬유유연제"]},
+    {"key": "skin", "name": "살냄새", "hint": "내 몸에서 나는 듯한 머스크", "search": "머스크 살냄새", "family": "musk", "words": ["살냄새", "머스크", "포근", "은은"]},
+    {"key": "shampoo", "name": "샴푸", "hint": "스쳐 갈 때 나는 머리 향", "search": "샴푸향", "family": "musk", "words": ["샴푸"]}
+  ]},
+  {"group": "달콤한", "color": "#a8641f", "scents": [
+    {"key": "vanilla", "name": "바닐라", "hint": "부드럽고 따뜻한 단맛", "search": "바닐라", "family": "sweet", "words": ["바닐라", "달콤", "달달"]},
+    {"key": "caramel", "name": "캐러멜", "hint": "눌은 설탕의 진한 단맛", "search": "카라멜", "family": "sweet", "words": ["캐러멜", "카라멜"]},
+    {"key": "chocolate", "name": "초콜릿", "hint": "쌉싸름한 코코아", "search": "초콜릿", "family": "sweet", "words": ["초콜릿", "초코", "코코아"]},
+    {"key": "honey", "name": "꿀", "hint": "끈적하고 노란 단맛", "search": "허니 꿀", "family": "sweet", "words": ["꿀향", "벌꿀", "허니"]},
+    {"key": "cottoncandy", "name": "솜사탕", "hint": "놀이공원의 설탕 향", "search": "솜사탕", "family": "sweet", "words": ["솜사탕", "놀이공원"]},
+    {"key": "milk", "name": "우유", "hint": "따뜻하게 데운 우유", "search": "우유 밀크", "family": "sweet", "words": ["우유", "밀크"]}
+  ]},
+  {"group": "차와 향신료", "color": "#4f7a45", "scents": [
+    {"key": "greentea", "name": "녹차", "hint": "맑고 쌉싸름한 찻잎", "search": "녹차 그린티", "family": "citrus", "words": ["녹차", "그린티"]},
+    {"key": "blacktea", "name": "홍차", "hint": "따뜻하게 우린 찻잎", "search": "홍차 블랙티", "family": "wood", "words": ["홍차", "블랙티"]},
+    {"key": "coffee", "name": "커피", "hint": "갓 내린 원두", "search": "커피", "family": "sweet", "words": ["커피", "원두", "카페"]},
+    {"key": "cinnamon", "name": "시나몬", "hint": "계피를 뿌린 디저트", "search": "시나몬", "family": "sweet", "words": ["시나몬", "계피"]}
+  ]}
+]
