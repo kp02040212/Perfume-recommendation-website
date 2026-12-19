@@ -1,0 +1,9 @@
+run = "python main.py"
+modules = ["python-3.11"]
+
+[deployment]
+run = ["gunicorn", "--bind", "0.0.0.0:5000", "main:app"]
+
+[[ports]]
+localPort = 5000
+externalPort = 80
